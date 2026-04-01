@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #0a3d91, #5dade2);
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 20px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+section {
+    padding: 30px;
+}
+
+.images img {
+    width: 250px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 20px;
+    background: white;
+    color: #0a3d91;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+.btn:hover {
+    background: #d6eaf8;
+}
+footer {
+    margin-top: 20px;
+    padding: 10px;
+    font-size: 14px;
+}
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.logo img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%; /* هذا يخليها دائرة */
+    object-fit: cover;
+    border: 3px solid white;
+    background: white;
+}
+.logo img:hover {
+    transform: scale(1.1);
+    transition: 0.3s; 
+    
